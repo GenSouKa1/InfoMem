@@ -1,0 +1,16 @@
+displayName: SQuAD (Stanford Question Answering Dataset)
+labelTypes:
+- Text
+license:
+- CC BY-SA 4.0
+mediaTypes:
+- Text
+paperUrl: https://arxiv.org/pdf/1606.05250v3.pdf
+publishDate: "2016"
+publishUrl: https://rajpurkar.github.io/SQuAD-explorer/
+publisher:
+- Stanford University
+tags:
+- Question And Answer
+taskTypes:
+- Visual Question Answering

@@ -1,0 +1,10 @@
+InfoMem
+
+This project includes code and components derived from MemAgent:
+https://github.com/BytedTsinghua-SIA/MemAgent
+
+MemAgent notice:
+Copyright 2023-2024 Bytedance Ltd. and/or its affiliates
+
+InfoMem modifications:
+Copyright 2026 InfoMem contributors
