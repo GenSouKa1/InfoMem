@@ -51,7 +51,7 @@ export MODELROOT=/path/to/models
 To prepare the default HotpotQA files used by the training examples, download the dataset to the repository-level `hotpotqa/` directory:
 
 ```bash
-cd /path/to/InfoBotMem
+cd /path/to/InfoMem
 huggingface-cli download BytedTsinghua-SIA/hotpotqa \
   --repo-type dataset \
   --local-dir hotpotqa
